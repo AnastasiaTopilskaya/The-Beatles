@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <title>Заказать Альбом</title>
+    <style>
+        body {
+            background-color: #f5f5f5;
+            font-family: Arial, sans-serif;
+        }
+        .menu {
+            text-align: center;
+            padding: 20px;
+        }
+        .menu a {
+            margin: 0 15px;
+            text-decoration: none;
+            color: #1E90FF;
+            font-weight: bold;
+        }
+        .order-form {
+            max-width: 600px;
+            margin: 30px auto;
+            padding: 20px;
+            background-color: white;
+            border-radius: 10px;
+            box-shadow: 0 0 10px rgba(0,0,0,0.1);
+        }
+        .form-group {
+            margin: 15px 0;
+        }
+        label {
+            display: block;
+            margin-bottom: 5px;
+            font-weight: bold;
+        }
+        input, select, textarea {
+            width: 100%;
+            padding: 8px;
+            border: 1px solid #ddd;
+            border-radius: 4px;
+        }
+        .submit-btn {
+            background-color: #4CAF50;
+            color: white;
+            padding: 10px 20px;
+            border: none;
+            border-radius: 4px;
+            cursor: pointer;
+            font-size: 16px;
+        }
+    </style>
+</head>
+<body>
+    <div class="menu">
+        <a href="index.html">Главная</a>
+        <a href="Info.html">Общая информация</a>
+        <a href="History.html">История</a>
+        <a href="Film.html">Фильмография</a>
+        <a href="Disc.html">Дискография</a>
+        <a href="Links.html">Источники</a>
+        <a href="Shop.html">Заказать Альбом</a>
+        <a href="Contact.html">Контакты</a>
+    </div>
+
+    <h1 align="center"><em>Заказать альбом The Beatles</em></h1>
+    
+    <div class="order-form">
+        <h2>Форма заказа</h2>
+        
+        <form action="#" method="post">
+            <div class="form-group">
+                <label for="name">Ваше имя:</label>
+                <input type="text" id="name" name="name" required>
+            </div>
+            
+            <div class="form-group">
+                <label for="email">Email:</label>
+                <input type="email" id="email" name="email" required>
+            </div>
+            
+            <div class="form-group">
+                <label for="phone">Телефон:</label>
+                <input type="tel" id="phone" name="phone">
+            </div>
+            
+            <div class="form-group">
+                <label for="album">Выберите альбом:</label>
+                <select id="album" name="album">
+                    <option value="please">Please Please Me (1963)</option>
+                    <option value="with">With The Beatles (1963)</option>
+                    <option value="hard">A Hard Day's Night (1964)</option>
+                    <option value="help">Help! (1965)</option>
+                    <option value="rubber">Rubber Soul (1965)</option>
+                    <option value="revolver">Revolver (1966)</option>
+                    <option value="sgt">Sgt. Pepper's Lonely Hearts Club Band (1967)</option>
+                    <option value="white">The Beatles (White Album) (1968)</option>
+                    <option value="abbey">Abbey Road (1969)</option>
+                    <option value="letitbe">Let It Be (1970)</option>
+                </select>
+            </div>
+            
+            <div class="form-group">
+                <label for="format">Формат:</label>
+                <select id="format" name="format">
+                    <option value="cd">CD</option>
+                    <option value="vinyl">Виниловая пластинка</option>
+                    <option value="digital">Цифровая версия</option>
+                </select>
+            </div>
+            
+            <div class="form-group">
+                <label for="quantity">Количество:</label>
+                <input type="number" id="quantity" name="quantity" min="1" max="10" value="1">
+            </div>
+            
+            <div class="form-group">
+                <label for="address">Адрес доставки:</label>
+                <textarea id="address" name="address" rows="3"></textarea>
+            </div>
+            
+            <div class="form-group">
+                <label for="comments">Комментарии к заказу:</label>
+                <textarea id="comments" name="comments" rows="4"></textarea>
+            </div>
+            
+            <button type="submit" class="submit-btn">Отправить заказ</button>
+        </form>
+    </div>
+    
+    <hr align="center" width="50%" size="1" color="green">
+    
+    <p align="center">
+        <font face="Arial" size="1">
+            &copy; © Все права защищены. 2025.
+        </font>
+    </p>
+</body>
+</html>
